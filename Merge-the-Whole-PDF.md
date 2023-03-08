@@ -9,8 +9,6 @@ To merge PDF documents into one file, please use the following method:
 
 ### 2. Open the PDF documents that contain the pages you want to merge.
 
- 
-
 `// File path`
 `CPDFDocument document1 = CPDFDocument.InitWithFilePath("filePath");`
 
