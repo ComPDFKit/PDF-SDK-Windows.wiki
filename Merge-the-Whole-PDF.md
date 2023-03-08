@@ -1,5 +1,7 @@
 ComPDFKit PDF SDK allows you to instantiate multiple CPDFDocument, and you can use the CPDFDocument API to merge two or more PDF files into a single one.
- 
+
+See all details [here](https://www.compdf.com/blog/merge-two-or-more-pdfs?utm_source=platform_code_github&utm_medium=platform_code_github&utm_campaign=outer_chain).
+
 To merge PDF documents into one file, please use the following method:
 
 ### 1. Create a blank PDF document.
