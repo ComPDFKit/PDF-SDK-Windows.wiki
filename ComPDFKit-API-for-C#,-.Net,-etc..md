@@ -4,13 +4,8 @@
  
 ComPDFKit supports various conversion formats, including converting to and from PDF. You can learn more information about our ComPDFKit API for conversion here. The following formats are listed, and you can have a [free trial](https://www.pdfreaderpro.com/online-tools?utm_source=platform_code_github&utm_medium=platform_code_github_wiki&utm_campaign=outer_chain):
 
-PDF to Office (Word, Excel, PPT)	Office (Word, Excel, PPT) to PDF
-PDF to HTML	                            HTML to PDF
-PDF to PNG	                            PNG to PDF
-PDF to TXT	                            TXT to PDF
-PDF to CSV	                            CSV to PDF
-PDF to RTF	                            RTF to PDF
-PDF to JPG	 
+- PDF to Office (Word, Excel, PPT), PDF to HTML, PDF to PNG, PDF to TXT, PDF to CSV, PDF to RTF, PDF to JPG	 
+- Office (Word, Excel, PPT) to PDF, HTML to PDF, PNG to PDF, TXT to PDF, CSV to PDF, RTF to PDF, etc.
 
 ### Edit, OCR, and More
 
